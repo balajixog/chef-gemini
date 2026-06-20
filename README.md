@@ -110,6 +110,8 @@ The recipe generation module (`src/components/api.js`) is designed for maximum r
 ## ⚙️ Available Scripts
 
 In the project directory, you can run:
+---
+MIT license
 
 - `npm run dev`: Runs the app in development mode.
 - `npm run build`: Builds the production-ready application inside the `dist` folder.
